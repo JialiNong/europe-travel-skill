@@ -6,12 +6,14 @@
 
 | 模块 | 做什么 | 示例 |
 |---|---|---|
-| **city-culture** 城市文艺行程 | 欧洲中大型城市排几天行程：官方旅游网站按口味筛选、这几天的展览、大型演唱会和英语脱口秀、主题 free walking tour、本地电影和书 | [伦敦 2027 复活节](https://htmlpreview.github.io/?https://github.com/JialiNong/europe-travel-skill/blob/main/europe-travel/modules/city-culture/examples/london-2027-03.html) |
-| **town-stay** 小镇住宿 | 小镇 + 公交 1 小时圈内的村子一起找住宿，Booking 和 Airbnb 比价，周边户外教练和 komoot 高分徒步 | [Garmisch-Partenkirchen](https://htmlpreview.github.io/?https://github.com/JialiNong/europe-travel-skill/blob/main/europe-travel/modules/town-stay/examples/garmisch-2027-01.html) |
-| **route** 交通路线 | 比价网站搜不到的走法：两端扩展枢纽、夜车、白天大巴越过贵的门户城市、官网真实票价 | [莱比锡 → 维也纳](https://htmlpreview.github.io/?https://github.com/JialiNong/europe-travel-skill/blob/main/europe-travel/modules/route/examples/leipzig-vienna.html) |
-| **hostel** 青旅比价 | 一个城市所有青旅的女生间，逐家对比 Booking、Hostelworld、官网、Airbnb 和 Google 上的其他渠道 | [伯尔尼（虚构数据）](https://htmlpreview.github.io/?https://github.com/JialiNong/europe-travel-skill/blob/main/europe-travel/modules/hostel/examples/bern-demo.html) |
+| **city-culture** 城市文艺行程 | 欧洲中大型城市排几天行程：官方旅游网站按口味筛选、这几天的展览、大型演唱会和英语脱口秀、主题 free walking tour、本地电影和书 | [伦敦 2027 复活节](https://jialinong.github.io/europe-travel-skill/europe-travel/modules/city-culture/examples/london-2027-03.html) |
+| **town-stay** 小镇住宿 | 小镇 + 公交 1 小时圈内的村子一起找住宿，Booking 和 Airbnb 比价，周边户外教练和 komoot 高分徒步 | [Garmisch-Partenkirchen](https://jialinong.github.io/europe-travel-skill/europe-travel/modules/town-stay/examples/garmisch-2027-01.html) |
+| **route** 交通路线 | 比价网站搜不到的走法：两端扩展枢纽、夜车、白天大巴越过贵的门户城市、官网真实票价 | [莱比锡 → 维也纳](https://jialinong.github.io/europe-travel-skill/europe-travel/modules/route/examples/leipzig-vienna.html) |
+| **hostel** 青旅比价 | 一个城市所有青旅的多人间床位（女生间 / 混合间 / 都行，按你的档案），逐家对比 Booking、Hostelworld、官网、Airbnb 和 Google 上的其他渠道 | [伯尔尼（虚构数据）](https://jialinong.github.io/europe-travel-skill/europe-travel/modules/hostel/examples/bern-demo.html) |
 
 总入口自己还做两件事：**多城市长线大框架**（「第一次去英国，先伦敦和爱尔兰」：顺序、每站几晚、每站用哪个模块），以及**旅行复盘**（记下让你开心、治愈的时刻，下次推荐时去找类似的）。
+
+**在线示例**：[jialinong.github.io/europe-travel-skill](https://jialinong.github.io/europe-travel-skill/)（每个页面右上角都可以切换中文 / English）。
 
 适用于 Claude、Claude Code、Cursor、Codex、ChatGPT、Gemini 等能上网的 AI agent。
 
@@ -76,7 +78,6 @@ node europe-travel/scripts/travel.mjs init --from europe-travel/examples/profile
 
 ## 还没做的
 
-- 青旅比价页只有中文，而且只比女生间；另外三个页面都是中英双语。
 - 多城市长线大框架只在对话里回答，还没有页面模板。
 
 ## License

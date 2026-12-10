@@ -1,6 +1,6 @@
 ---
 name: "europe-travel"
-description: "欧洲旅行总入口：读用户的永久旅行档案（口味、固定情况、开心和治愈的时刻），为每次旅行建上下文，同一个地方一个月内问两次就建地点档案，再分派给四个模块——城市文艺行程（city-culture）、小镇住宿和周边户外（town-stay）、交通路线和比价（route）、青旅女生间多渠道比价（hostel），也能先排多城市长线的大框架、旅行回来后做复盘。用户说要去欧洲某个城市或小镇玩、问怎么去某地、住哪、青旅比价、排一条多国长线、或者聊刚结束的旅行时使用。"
+description: "欧洲旅行总入口：读用户的永久旅行档案（口味、固定情况、开心和治愈的时刻），为每次旅行建上下文，同一个地方一个月内问两次就建地点档案，再分派给四个模块——城市文艺行程（city-culture）、小镇住宿和周边户外（town-stay）、交通路线和比价（route）、青旅多人间多渠道比价（hostel，房型按档案：女生间 / 混合间 / 都行），也能先排多城市长线的大框架、旅行回来后做复盘。用户说要去欧洲某个城市或小镇玩、问怎么去某地、住哪、青旅比价、排一条多国长线、或者聊刚结束的旅行时使用。"
 ---
 
 # 欧洲旅行总入口（Europe Travel）
@@ -12,7 +12,7 @@ description: "欧洲旅行总入口：读用户的永久旅行档案（口味、
 | **city-culture** | 欧洲中大型城市的文艺向几天行程（官方旅游网站 + 口味筛选、展览、演出、free walking tour、影视书） | `modules/city-culture/MODULE.md` |
 | **town-stay** | 小镇 + 公交 1 小时圈内村镇的住宿比价，周边户外运动和 komoot 徒步 | `modules/town-stay/MODULE.md` |
 | **route** | A 到 B 的交通方案：扩展两端枢纽、夜车、大巴越过贵的门户、官网和比价平台的真实价格 | `modules/route/MODULE.md` |
-| **hostel** | 一个城市的青旅女生间，Booking / Hostelworld / 官网 / Airbnb / Google 渠道逐家比价 | `modules/hostel/MODULE.md` |
+| **hostel** | 一个城市的青旅多人间床位（女生间 / 混合间 / 都行，按档案或这次的要求），Booking / Hostelworld / 官网 / Airbnb / Google 渠道逐家比价 | `modules/hostel/MODULE.md` |
 | **长线大框架**（本文件里） | 多城市、多国的路线顺序、每站几晚、各段大概怎么走，再决定每站调用哪个模块 | 见下面「长线大框架」 |
 | **旅行复盘**（本文件里） | 旅行回来后记下开心、治愈和踩坑的时刻，写进永久档案，下次推荐用 | 见下面「旅行复盘」 |
 
@@ -159,4 +159,4 @@ node <skill 目录>/scripts/travel.mjs log --place "Garmisch-Partenkirchen" --mo
 
 ## 语言
 
-和用户对话用用户的语言。页面语言按 `profile.md` 的「页面语言」（没有就用用户的语言）；city-culture、town-stay、route 的页面支持中英双语，hostel 的页面目前只有中文。
+和用户对话用用户的语言。页面语言按 `profile.md` 的「页面语言」（没有就用用户的语言）；四个模块的页面都支持中英双语。

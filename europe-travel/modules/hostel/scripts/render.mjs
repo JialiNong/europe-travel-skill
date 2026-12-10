@@ -64,7 +64,7 @@ function isNum(v) { return typeof v === "number" && Number.isFinite(v); }
 
 // Only checks what rendering needs; see schema/hostel.schema.json for the full format.
 function validate(d) {
-  const STATUSES = ["ok", "no-female", "sold-out", "not-listed", "not-found", "blocked", "unverified"];
+  const STATUSES = ["ok", "no-match", "no-female", "sold-out", "not-listed", "not-found", "blocked", "unverified"];
   const p = [];
   if (typeof d !== "object" || d === null || Array.isArray(d)) return ["the top level must be an object"];
   for (const k of ["title", "city", "checkin", "checkout", "queriedAt"]) {

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Europe Travel · AI-agent skill demos</title>
+<meta name="description" content="One AI-agent skill for planning trips in Europe: city culture plans, small-town stays, routes and fares, hostel price comparison. Live demo pages.">
+<style>
+:root{
+  --bg:#f4f1ea; --surface:#fffdf8; --ink:#1d2430; --muted:#5d6675; --line:#e2dccf;
+  --accent:#1f5f8f; --accent-soft:#e3eef6;
+  --f-display:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --f-body:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Noto Sans SC",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root{
+  --bg:#12161d; --surface:#1a1f28; --ink:#e8e4db; --muted:#9aa3b2; --line:#2a313d;
+  --accent:#7cb6e3; --accent-soft:#1b2d3c;
+}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--f-body)}
+.wrap{max-width:1040px;margin:0 auto;padding:56px 24px 72px}
+.eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--f-display);font-size:clamp(34px,5vw,52px);line-height:1.1;margin:10px 0 16px;font-weight:700}
+.lede{font-size:18px;max-width:46em;margin:0}
+.lede-zh{color:var(--muted);max-width:46em;margin:8px 0 0}
+.links{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0 44px}
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:14px;border-radius:999px;padding:10px 20px;background:var(--accent);color:var(--surface)}
+.btn.ghost{background:var(--accent-soft);color:var(--accent)}
+.btn:focus-visible,.card:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:inherit;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--accent);transform:translateY(-2px)}
+.card img{display:block;width:100%;aspect-ratio:11/7;object-fit:cover;object-position:top;border-bottom:1px solid var(--line);background:var(--bg)}
+.card .body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px;flex:1}
+.mod{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:var(--accent)}
+.card h2{font-family:var(--f-display);font-size:22px;margin:0;line-height:1.25}
+.card p{margin:0;color:var(--muted);font-size:14.5px}
+.card .zh{font-size:13.5px}
+.card .go{margin-top:auto;padding-top:10px;font-weight:600;font-size:14px;color:var(--accent)}
+.more{margin-top:48px;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font-size:14.5px}
+.more a{color:var(--accent)}
+@media (prefers-reduced-motion: reduce){.card{transition:none}.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="eyebrow">AI-agent skill · Claude · Cursor · Codex · ChatGPT · Gemini</div>
+  <h1>Europe Travel</h1>
+  <p class="lede">One skill for planning trips in Europe like a seasoned budget traveller. It reads your travel profile, keeps a context for each trip, remembers the places you keep asking about, and renders every answer as a bilingual page. These are live demo pages, one per module.</p>
+  <p class="lede-zh">一个会记住你口味的欧洲旅行 AI skill：一个总入口读你的旅行档案，分派给四个模块，每个结果都是一张中英双语的页面。下面是每个模块的在线示例，页面右上角可以切换中文 / EN。</p>
+  <div class="links">
+    <a class="btn" href="https://github.com/JialiNong/europe-travel-skill">View on GitHub</a>
+    <a class="btn ghost" href="https://github.com/JialiNong/europe-travel-skill/blob/main/README.zh-CN.md">中文说明</a>
+  </div>
+
+  <div class="grid">
+    <a class="card" href="europe-travel/modules/city-culture/examples/london-2027-03.html">
+      <img src="docs/screenshots/city-culture-screenshot-desktop.png" alt="City culture plan for London" loading="lazy">
+      <div class="body">
+        <span class="mod">city-culture</span>
+        <h2>City culture plan: London</h2>
+        <p>Day-by-day plan from official tourism sites, filtered by taste, with exhibitions, shows, walking tours, films and books.</p>
+        <p class="zh">城市文艺行程：伦敦</p>
+        <span class="go">Open demo →</span>
+      </div>
+    </a>
+    <a class="card" href="europe-travel/modules/town-stay/examples/garmisch-2027-01.html">
+      <img src="docs/screenshots/town-stay-screenshot-desktop.png" alt="Small-town stay comparison for Garmisch-Partenkirchen" loading="lazy">
+      <div class="body">
+        <span class="mod">town-stay</span>
+        <h2>Town stays: Garmisch-Partenkirchen</h2>
+        <p>The town plus every village within an hour by public transport, Booking vs Airbnb, outdoor coaches and top komoot hikes.</p>
+        <p class="zh">小镇住宿和周边户外</p>
+        <span class="go">Open demo →</span>
+      </div>
+    </a>
+    <a class="card" href="europe-travel/modules/route/examples/leipzig-vienna.html">
+      <img src="docs/screenshots/route-screenshot-desktop.png" alt="Route comparison from Leipzig to Vienna" loading="lazy">
+      <div class="body">
+        <span class="mod">route</span>
+        <h2>Routes &amp; fares: Leipzig → Vienna</h2>
+        <p>Hub expansion, night trains and daytime buses that booking sites miss, with real fares from operator sites.</p>
+        <p class="zh">交通路线和比价</p>
+        <span class="go">Open demo →</span>
+      </div>
+    </a>
+    <a class="card" href="europe-travel/modules/hostel/examples/bern-demo.html">
+      <img src="docs/screenshots/hostel-screenshot-desktop.png" alt="Hostel dorm price comparison for Bern" loading="lazy">
+      <div class="body">
+        <span class="mod">hostel</span>
+        <h2>Hostel dorm prices: Bern</h2>
+        <p>Every hostel in town, one dorm bed (women's, mixed or any), priced across Booking, Hostelworld, official sites, Airbnb and Google. Demo data.</p>
+        <p class="zh">青旅多人间多渠道比价（虚构数据）</p>
+        <span class="go">Open demo →</span>
+      </div>
+    </a>
+  </div>
+
+  <p class="more">Each page is rendered from JSON by a fixed template, so the agent only writes data. Source, setup and design notes are in the <a href="https://github.com/JialiNong/europe-travel-skill#readme">README</a>. MIT licensed.</p>
+</main>
+</body>
+</html>

@@ -35,7 +35,7 @@ def is_num(v):
     return isinstance(v, (int, float)) and not isinstance(v, bool)
 
 
-STATUSES = ("ok", "no-female", "sold-out", "not-listed", "not-found", "blocked", "unverified")
+STATUSES = ("ok", "no-match", "no-female", "sold-out", "not-listed", "not-found", "blocked", "unverified")
 
 
 def validate(d):

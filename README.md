@@ -6,12 +6,14 @@
 
 | Module | What it does | Example |
 |---|---|---|
-| **city-culture** | Culture-first day plans for mid-to-large cities: official tourism sites filtered by your taste, current exhibitions, big concerts and English stand-up, themed free walking tours, local films and books | [London, Easter 2027](https://htmlpreview.github.io/?https://github.com/JialiNong/europe-travel-skill/blob/main/europe-travel/modules/city-culture/examples/london-2027-03.html) |
-| **town-stay** | Stays in a small town *and* every village within one hour by public transport, Booking vs Airbnb, plus outdoor coaches and top komoot hikes | [Garmisch-Partenkirchen](https://htmlpreview.github.io/?https://github.com/JialiNong/europe-travel-skill/blob/main/europe-travel/modules/town-stay/examples/garmisch-2027-01.html) |
-| **route** | A → B routes that booking sites miss: hub expansion, night trains, daytime buses that skip expensive gateways, real fares on operator sites | [Leipzig → Vienna](https://htmlpreview.github.io/?https://github.com/JialiNong/europe-travel-skill/blob/main/europe-travel/modules/route/examples/leipzig-vienna.html) |
-| **hostel** | Every hostel in a city, one dorm bed, priced on Booking, Hostelworld, the official site, Airbnb and Google's other channels | [Bern (demo data)](https://htmlpreview.github.io/?https://github.com/JialiNong/europe-travel-skill/blob/main/europe-travel/modules/hostel/examples/bern-demo.html) |
+| **city-culture** | Culture-first day plans for mid-to-large cities: official tourism sites filtered by your taste, current exhibitions, big concerts and English stand-up, themed free walking tours, local films and books | [London, Easter 2027](https://jialinong.github.io/europe-travel-skill/europe-travel/modules/city-culture/examples/london-2027-03.html) |
+| **town-stay** | Stays in a small town *and* every village within one hour by public transport, Booking vs Airbnb, plus outdoor coaches and top komoot hikes | [Garmisch-Partenkirchen](https://jialinong.github.io/europe-travel-skill/europe-travel/modules/town-stay/examples/garmisch-2027-01.html) |
+| **route** | A → B routes that booking sites miss: hub expansion, night trains, daytime buses that skip expensive gateways, real fares on operator sites | [Leipzig → Vienna](https://jialinong.github.io/europe-travel-skill/europe-travel/modules/route/examples/leipzig-vienna.html) |
+| **hostel** | Every hostel in a city, one dorm bed (women's, mixed or any, from your profile), priced on Booking, Hostelworld, the official site, Airbnb and Google's other channels | [Bern (demo data)](https://jialinong.github.io/europe-travel-skill/europe-travel/modules/hostel/examples/bern-demo.html) |
 
 The entry point also does two things on its own: a **multi-city outline** ("two weeks in the UK, London and Ireland first": orders, nights per stop, which module to run where) and a **post-trip review** that records the moments that made you happy, so the next recommendations look for more of them.
+
+**Live demos:** [jialinong.github.io/europe-travel-skill](https://jialinong.github.io/europe-travel-skill/) (every page switches between 中文 and English at the top right).
 
 It works with any agent that can browse the web: Claude, Claude Code, Cursor, Codex, ChatGPT, Gemini.
 
@@ -109,11 +111,11 @@ europe-travel/                     ← the skill (zip this folder for Claude)
     ├── route/         …
     └── hostel/        …
 AGENTS.md · CLAUDE.md · GEMINI.md · .cursor/rules/ · .claude/skills/
+index.html                         ← GitHub Pages index of the four demo pages
 ```
 
 ## Known gaps
 
-- The hostel page is Chinese-only and compares women's dorms only; the other three pages are bilingual.
 - The multi-city outline answers in the conversation; it has no page template yet.
 - `SKILL.md` and `MODULE.md` files are written in Chinese. Agents follow them in any language.
 
