@@ -1,0 +1,134 @@
+{
+  "title": "青旅比价模板",
+  "version": 1,
+  "city": "Bern",
+  "heading": "Bern 青旅女生间（示例数据）",
+  "dateLabel": "12 月 18–20 日（周五–周日）",
+  "checkin": "2026-12-18",
+  "checkout": "2026-12-20",
+  "nights": 2,
+  "beds": 1,
+  "currency": "€",
+  "queriedAt": "2026-10-31 10:20",
+  "reference": { "name": "Bern Hbf", "lat": 46.9489, "lng": 7.4393 },
+  "intro": "这是模板示例，青旅名字和价格全部虚构。只比女生间（female dorm）的一张床；价格统一换算成欧元，含税费，城市税单独写。",
+  "verdict": {
+    "items": [
+      "<b>最便宜：#2 Aare Loft Hostel</b>，官网直订 31€/晚，比 Booking 便宜 4€，步行 6 分钟到 Hbf。",
+      "<b>评分最高：#1 Rosengarten Hostel</b>，Hostelworld 9.4（2,310 条），Hostelworld 34€/晚。",
+      "共查了 7 家青旅，5 家这两晚有女生间可订；2 家只有混住间或女生间已满，列在页面最下面。"
+    ],
+    "alerts": [
+      "Google 地图显示 #4 的最低价 27€，点进去是混住间价格，女生间没有在 Google 上标价，所以标成「未确认」。"
+    ]
+  },
+  "hostels": [
+    {
+      "name": "Rosengarten Hostel",
+      "area": "Altstadt",
+      "address": "Musterweg 12, 3011 Bern",
+      "lat": 46.9478, "lng": 7.4512,
+      "toStation": "步行 12 分钟到 Hbf / 电车 12 号 4 分钟",
+      "femaleDorm": "6 人女生间，房内卫浴，每床带帘子和插座",
+      "facilities": ["客用厨房", "储物柜", "24h 前台", "洗衣机"],
+      "breakfast": "不含，可加 9€",
+      "cityTax": "约 4€/晚，到店付",
+      "checkinTime": "15:00–23:00",
+      "tag": "老城里",
+      "oneLiner": "评分最高，女生间有帘子",
+      "officialUrl": "https://example.com/rosengarten",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bern+hostel",
+      "summary": "老城中心，安静；官网要求 Hostelling International 会员，否则每晚加约 6€ 非会员附加费，所以官网价反而不最低。",
+      "offers": [
+        { "channel": "Hostelworld", "room": "6 Bed Female Dorm Ensuite", "perNight": 34, "rating": "9.4 (2,310)", "cancel": "入住前 2 天免费取消", "payment": "订金 15%，余款到店付", "url": "https://www.hostelworld.com/" },
+        { "channel": "Booking", "room": "Bed in 6-Bed Female Dormitory Room", "total": 74, "rating": "9.1 (1,105)", "cancel": "不可退", "url": "https://www.booking.com/", "note": "公开价，登录 Genius 后可能更低" },
+        { "channel": "官网", "room": "6er-Zimmer Frauen", "perNight": 36, "cancel": "入住前 1 天免费取消", "url": "https://example.com/rosengarten", "note": "含非会员附加费；HI 会员 30€/晚" },
+        { "channel": "Airbnb", "status": "not-listed" }
+      ],
+      "notes": ["入住时要出示护照", "女生间在 3 楼，没有电梯"]
+    },
+    {
+      "name": "Aare Loft Hostel",
+      "area": "Länggasse",
+      "lat": 46.9531, "lng": 7.4330,
+      "toStation": "步行 6 分钟到 Hbf",
+      "femaleDorm": "8 人女生间，公共卫浴",
+      "facilities": ["客用厨房", "储物柜", "酒吧"],
+      "breakfast": "不含",
+      "cityTax": "已含在价格里",
+      "tag": "离车站最近",
+      "oneLiner": "官网直订最便宜",
+      "officialUrl": "https://example.com/aareloft",
+      "offers": [
+        { "channel": "官网", "room": "Female Dorm 8 Beds", "perNight": 31, "cancel": "入住前 3 天免费取消", "url": "https://example.com/aareloft", "note": "官网写「直订价保证」" },
+        { "channel": "Booking", "room": "Bunk Bed in Female Dormitory Room", "perNight": 35, "rating": "8.4 (642)", "cancel": "免费取消至 12/15", "url": "https://www.booking.com/", "note": "公开价，登录 Genius 后可能更低" },
+        { "channel": "Hostelworld", "room": "8 Bed Female Dorm", "perNight": 33.5, "rating": "8.7 (980)", "cancel": "不可退", "url": "https://www.hostelworld.com/" },
+        { "channel": "Trip.com", "via": "Google 地图", "room": "Female Dorm", "perNight": 34, "url": "https://www.trip.com/" }
+      ]
+    },
+    {
+      "name": "Bärengraben Backpackers",
+      "area": "Kirchenfeld",
+      "lat": 46.9425, "lng": 7.4480,
+      "toStation": "电车 6 号 7 分钟，下车走 3 分钟",
+      "femaleDorm": "4 人女生间，房内洗手台",
+      "facilities": ["客用厨房", "储物柜"],
+      "breakfast": "含简单早餐",
+      "cityTax": "约 4€/晚，到店付",
+      "oneLiner": "含早餐，房间小",
+      "officialUrl": "https://example.com/baerengraben",
+      "offers": [
+        { "channel": "Booking", "room": "Bed in 4-Bed Female Dormitory Room", "perNight": 38, "rating": "8.2 (310)", "cancel": "免费取消至 12/17", "url": "https://www.booking.com/", "note": "公开价，登录 Genius 后可能更低" },
+        { "channel": "Hostelworld", "room": "4 Bed Female Dorm", "perNight": 37, "rating": "8.5 (402)", "url": "https://www.hostelworld.com/" },
+        { "channel": "官网", "status": "not-found", "url": "https://example.com/baerengraben", "note": "官网预订引擎打不开，只能邮件询价" }
+      ]
+    },
+    {
+      "name": "Marzili Social Hostel",
+      "area": "Marzili",
+      "lat": 46.9440, "lng": 7.4405,
+      "toStation": "步行 15 分钟到 Hbf",
+      "femaleDorm": "10 人女生间，公共卫浴",
+      "facilities": ["客用厨房", "储物柜", "公共活动"],
+      "breakfast": "不含",
+      "tag": "大房间",
+      "oneLiner": "派对向，晚上较吵",
+      "offers": [
+        { "channel": "Hostelworld", "room": "10 Bed Female Dorm", "perNight": 36, "rating": "8.0 (1,540)", "cancel": "入住前 2 天免费取消", "url": "https://www.hostelworld.com/" },
+        { "channel": "Booking", "room": "Bed in 10-Bed Female Dormitory Room", "perNight": 39, "rating": "7.9 (870)", "url": "https://www.booking.com/", "note": "公开价，登录 Genius 后可能更低" },
+        { "channel": "Agoda", "via": "Google 地图", "status": "unverified", "perNight": 27, "url": "https://www.agoda.com/", "note": "Google 显示的最低价是混住间，点进去找不到女生间的价格" }
+      ],
+      "notes": ["Hostelworld 评价里多人提到周末晚上楼下酒吧吵"]
+    },
+    {
+      "name": "Bahnhof Pod Hostel",
+      "area": "Bahnhof 西侧",
+      "lat": 46.9493, "lng": 7.4352,
+      "toStation": "步行 4 分钟到 Hbf",
+      "femaleDorm": "胶囊式女生层，每个床位独立",
+      "facilities": ["储物柜", "24h 前台"],
+      "breakfast": "不含",
+      "cityTax": "已含在价格里",
+      "oneLiner": "没有厨房，评分一般",
+      "offers": [
+        { "channel": "Booking", "room": "Single Bed in Female Capsule", "perNight": 42, "rating": "7.2 (512)", "cancel": "免费取消至 12/16", "url": "https://www.booking.com/", "note": "公开价，登录 Genius 后可能更低" },
+        { "channel": "Hostelworld", "status": "sold-out", "url": "https://www.hostelworld.com/" },
+        { "channel": "Airbnb", "room": "Shared room · female pod", "total": 92, "rating": "4.3 (48)", "url": "https://www.airbnb.com/", "note": "已含清洁费和服务费" }
+      ]
+    }
+  ],
+  "matrixNote": "「≈27€?」表示 Google 地图给出的价格还没确认是女生间。",
+  "excluded": [
+    { "name": "Zytglogge Youth Hotel", "url": "https://example.com/zytglogge", "why": "只有混住间（最低 29€/晚）和私人房，没有女生间。" },
+    { "name": "Gurten Hostel", "why": "女生间这两晚在所有渠道都满房；12 月 20 日之后有空位。" }
+  ],
+  "footer": {
+    "paragraphs": [
+      "青旅名单来源：Hostelworld 城市页、Booking「青年旅舍」筛选、Google 地图搜「hostel Bern」，合并去重。",
+      "瑞士青旅的价格平台上显示 CHF，按查询当天汇率换算成欧元。"
+    ],
+    "links": [
+      [{ "text": "Hostelworld 城市页", "url": "https://www.hostelworld.com/" }, { "text": "Booking 搜索", "url": "https://www.booking.com/" }, { "text": "Google 地图", "url": "https://www.google.com/maps" }]
+    ]
+  }
+}

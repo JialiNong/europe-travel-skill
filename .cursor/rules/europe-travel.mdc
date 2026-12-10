@@ -1,0 +1,11 @@
+---
+description: 欧洲旅行：城市行程、小镇住宿、交通路线和比价、青旅比价、多城市长线规划、旅行复盘时使用
+globs:
+alwaysApply: false
+---
+
+按仓库根目录的 `AGENTS.md` 工作：
+
+- 先读 `europe-travel/SKILL.md`（总入口），它会告诉你去哪读用户档案、用哪个模块。
+- 再读 `europe-travel/modules/<模块>/MODULE.md`，按它的步骤查。
+- 查完写 JSON 存进 `<数据目录>/trips/<旅行 id>/`，用 `node europe-travel/scripts/render.mjs <json>` 渲染，不要手写 HTML。

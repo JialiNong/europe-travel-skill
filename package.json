@@ -1,0 +1,16 @@
+{
+  "name": "europe-travel-skill",
+  "version": "2.0.0",
+  "description": "给 AI agent 用的欧洲旅行 skill：一个总入口读用户档案和旅行上下文，分派给城市文艺行程、小镇住宿、交通路线、青旅比价四个模块，输出 JSON 并用固定模板渲染成页面。",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "render": "node europe-travel/scripts/render.mjs",
+    "examples": "for f in europe-travel/modules/*/examples/*.json; do node europe-travel/scripts/render.mjs \"$f\" || exit 1; done",
+    "travel": "node europe-travel/scripts/travel.mjs",
+    "init": "node europe-travel/scripts/travel.mjs init",
+    "package": "rm -f europe-travel.zip && zip -r europe-travel.zip europe-travel -x '*.DS_Store'"
+  },
+  "engines": { "node": ">=18" },
+  "license": "MIT"
+}

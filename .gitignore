@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+# 你自己的档案和行程（含个人信息），永远不提交
+europe-travel/user/
+trips/
+plans/
+stays/
+europe-travel.zip

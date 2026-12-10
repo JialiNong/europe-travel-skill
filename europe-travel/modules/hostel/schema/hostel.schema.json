@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/JialiNong/europe-travel-skill/europe-travel/modules/hostel/schema/hostel.schema.json",
+  "title": "Hostel dorm price comparison",
+  "description": "青旅女生间比价页的数据。标「html」的字段允许 <b> <i> <a> <br> 等行内标签，其余是纯文本。页面目前只有中文。",
+  "type": "object",
+  "required": ["title", "city", "checkin", "checkout", "queriedAt", "hostels"],
+  "properties": {
+    "module": { "const": "hostel", "description": "可选；给总渲染脚本识别用" },
+    "title": { "type": "string", "description": "页面标题，两到四个词，例如「Bern 青旅比价」" },
+    "version": { "type": "integer" },
+    "city": { "type": "string" },
+    "heading": { "type": "string" },
+    "eyebrow": { "type": "string" },
+    "dateLabel": { "type": "string", "description": "例如「12 月 18–20 日（周五–周日）」" },
+    "checkin": { "type": "string", "format": "date" },
+    "checkout": { "type": "string", "format": "date" },
+    "nights": { "type": "number" },
+    "beds": { "type": "number", "default": 1 },
+    "currency": { "type": "string", "default": "€" },
+    "queriedAt": { "type": "string" },
+    "reference": {
+      "type": "object",
+      "description": "算距离的参考点，默认主火车站",
+      "properties": { "name": { "type": "string" }, "lat": { "type": "number" }, "lng": { "type": "number" } }
+    },
+    "intro": { "type": "string", "description": "html" },
+    "verdict": {
+      "type": "object",
+      "properties": {
+        "items": { "type": "array", "items": { "type": "string" }, "description": "html" },
+        "alerts": { "type": "array", "items": { "type": "string" }, "description": "html" }
+      }
+    },
+    "hostels": {
+      "type": "array",
+      "description": "按推荐顺序",
+      "items": {
+        "type": "object",
+        "required": ["name", "offers"],
+        "properties": {
+          "name": { "type": "string" },
+          "area": { "type": "string" },
+          "address": { "type": "string" },
+          "lat": { "type": "number" },
+          "lng": { "type": "number" },
+          "toStation": { "type": "string" },
+          "femaleDorm": { "type": "string" },
+          "facilities": { "type": "array", "items": { "type": "string" } },
+          "breakfast": { "type": "string" },
+          "cityTax": { "type": "string" },
+          "checkinTime": { "type": "string" },
+          "tag": { "type": "string", "description": "特点；不要写「最便宜」「评分最高」，会自动标" },
+          "oneLiner": { "type": "string" },
+          "officialUrl": { "type": "string" },
+          "mapsUrl": { "type": "string" },
+          "rating": { "type": "string" },
+          "summary": { "type": "string", "description": "html" },
+          "notes": { "type": "array", "items": { "type": "string" }, "description": "html" },
+          "offers": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["channel"],
+              "properties": {
+                "channel": { "type": "string", "description": "Booking / Hostelworld / 官网 / Airbnb，或其他平台名" },
+                "status": { "enum": ["ok", "no-female", "sold-out", "not-listed", "not-found", "blocked", "unverified"] },
+                "room": { "type": "string" },
+                "perNight": { "type": "number" },
+                "total": { "type": "number" },
+                "rating": { "type": "string", "description": "例如「8.6 (1,240)」" },
+                "cancel": { "type": "string" },
+                "payment": { "type": "string" },
+                "via": { "type": "string" },
+                "url": { "type": "string" },
+                "note": { "type": "string", "description": "html" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "matrixNote": { "type": "string", "description": "html" },
+    "excludedTitle": { "type": "string" },
+    "excluded": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "properties": { "name": { "type": "string" }, "url": { "type": "string" }, "why": { "type": "string", "description": "html" } }
+      }
+    },
+    "footer": {
+      "type": "object",
+      "properties": {
+        "paragraphs": { "type": "array", "items": { "type": "string" } },
+        "links": { "type": "array", "items": { "type": "array", "items": { "type": "object", "properties": { "text": { "type": "string" }, "url": { "type": "string" } } } } }
+      }
+    }
+  }
+}
